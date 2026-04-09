@@ -1,0 +1,327 @@
+body{
+border: 70px solid rgb(196, 196, 196);
+padding-top: 0px;
+margin: 0px;
+
+}
+
+
+
+
+/*começo da foto da offspring */
+
+.offspring{
+   font-family: roboto;
+   color: black;
+   position: absolute;
+   left: 700px;
+   font-size: 50px;
+   top:100px;
+}
+
+.bandarock{
+font-family: roboto;
+font-weight: 300;
+left: 670px;
+position: absolute;
+top:210px;
+font-size: 20px;
+
+}
+
+
+.imagem{
+
+position: absolute;
+left: 400px;
+top:300px;
+height:700px;
+
+
+}
+
+
+.integrantes{
+
+font-family: roboto;
+font-weight: 300;
+left: 750px;
+position: absolute;
+top:990px;
+font-size: 20px;
+
+}
+
+
+
+/*final da foto da offspring */
+
+
+/*começo da descrição*/
+
+.about{
+   font-family: roboto;
+   color: black;
+   position: absolute;
+   left: 120px;
+   font-size: 40px;
+   top: 1100px;
+}
+
+
+/*primeiro parágrafo*/
+.pum{
+ font-family: roboto;
+   color: black;
+   position: absolute;
+   left: 120px;
+  font-size: 20px;
+   top: 1180px;
+   font-weight: 350;
+    
+}
+
+strong{
+font-weight: 600;
+
+
+}
+
+
+
+.pdois{
+font-family: roboto;
+   color: black;
+   position: absolute;
+   left: 120px;
+  font-size: 20px;
+   top: 1250px;
+   font-weight: 350;
+
+
+}
+
+.ptres{
+
+    font-family: roboto;
+   color: black;
+   position: absolute;
+   left: 120px;
+  font-size: 20px;
+   top: 1320px;
+   font-weight: 350;
+}
+
+
+.pquatro{
+
+    font-family: roboto;
+   color: black;
+   position: absolute;
+   left: 120px;
+  font-size: 20px;
+   top: 1390px;
+   font-weight: 350;
+}
+
+
+
+.linha{
+  font-family: roboto;
+   color: black;
+   position: absolute;
+   left: 120px;
+  font-size: 20px;
+   top: 1500px;
+   font-weight: 100;
+
+
+
+}
+
+
+/*Final descrição até a linha meio apagada*/
+
+
+
+
+
+
+.container{
+    
+  
+   position: absolute;
+   left: 120px;
+  font-size: 20px;
+   top: 1600px;
+  
+   background-color:rgb(196, 196, 196) ;
+   height:300px;
+   width: 1560px;
+}
+
+
+.vender{
+position:absolute;
+top:50px;
+left: 100px;
+font-family: roboto;
+
+
+
+}
+
+.holland{
+
+
+    font-family: roboto;
+   color: black;
+   position: absolute;
+   left: 35px;
+  font-size: 20px;
+   top: 200px;
+   font-weight: 350;
+   font-style: italic;
+
+}
+
+.linha2{
+font-family: roboto;
+   color: black;
+   position: absolute;
+   left: 120px;
+  font-size: 20px;
+   top: 1921px;
+   font-weight: 100;
+
+
+
+}
+
+/* Curiosidaes */
+.curiosidades{
+    font-family: roboto;
+   color: black;
+   position: absolute;
+   left: 120px;
+   font-size: 30px;
+   top: 2000px;
+}
+
+.lista{
+  font-family: roboto;
+   color: black;
+   position: absolute;
+   left: 140px;
+   font-size: 20px;
+   top: 2065px;
+   line-height: 37px;
+   
+
+}
+
+/*Final Curiosidades */
+
+
+
+
+
+
+/* Letra de musica começo */
+.container2{
+position: absolute;
+   left: 120px;
+  font-size: 20px;
+   top: 2350px;
+  
+   background-color:rgb(196, 196, 196) ;
+   height:450px;
+   width: 1560px;
+
+
+
+
+
+
+
+
+}
+
+
+
+
+.chances{
+
+position:absolute;
+top:20px;
+left: 100px;
+font-family: roboto;
+
+
+
+
+}
+
+.kids{
+
+    font-family: roboto;
+   color: black;
+   position: absolute;
+   left: -60px;
+  font-size: 20px;
+   top: 310px;
+   font-weight: 350;
+   font-style: italic;
+
+
+}
+
+.hola{
+
+top:500px;
+position: absolute;
+height: 800px;
+left: 155px;
+
+}
+
+
+
+.integrantes2{
+
+font-family: roboto;
+font-weight: 300;
+left: 550px;
+position: absolute;
+top:1290px;
+font-size: 20px;
+
+}
+
+.informacoes{
+font-family: roboto;
+   color: black;
+   position: absolute;
+   left: 0px;
+   font-size: 30px;
+   top: 1400px;
+}
+
+
+.saber{
+
+      font-family: roboto;
+   color: black;
+   position: absolute;
+   left: 0px;
+   font-size: 20px;
+   top: 1460px;
+   line-height: 37px;
+}
+
+.link{
+
+text-decoration: none;
+color: green;
+
+}
